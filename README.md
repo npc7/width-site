@@ -182,3 +182,15 @@ tags: [KYT, 稳定币]
 - **首页海报首屏**：`type: ledger` 加 `poster: true`。标题靠左、特大字；导语里的 `**粗体**` 单独成一行；按钮和小字在右下。
 - **三个不等于**：`type: marks`（`src/_includes/sections/marks.njk`），深色整幅。字段：`title, lead, items[{tag, a, b, title, text}]`，页面上显示成「a ≠ b」。
 - **中文大标题字体**：`src/assets/fonts/dart-display-zh.woff2`（Noto Sans SC Black 的子集，SIL OFL 1.1）和 `src/assets/css/display-zh.css` 由 `scripts/subset-display-font.py` 生成，只在中文页加载。内容改动比较大之后重跑一次脚本（用法写在脚本开头）；不重跑也不会缺字，只是会多下载一个备用字体文件。
+
+## V4：公司层面的叙事（2026-11-29）
+
+首页在产品之上加了一层「Width 是谁、为什么专做稳定币」。定位和写法见 `MESSAGING.md` 第 0 节。
+
+- **kicker**：章节上方看得见的一行小字（`eyebrow` 全站不显示）。`ledger`、`thesis`、`atlas`、`company`、`posts` 和所有用 `partials/section-head.njk` 的版块都可以写 `kicker:`。
+- **首屏**：`type: ledger` 新增 `kicker`（公司身份一行）和 `titleSize: m`（海报标题小一号，给每行较长的标题用）。
+- **我们的判断**：`type: thesis`（`sections/thesis.njk`）。字段：`kicker, title, lead, events[{date, text, src}], note, claim{kicker, title, text}`。`events` 只写有公开出处的事实，`src` 写出处。
+- **我们建的东西**：`type: atlas`（`sections/atlas.njk`），深色整幅。字段：`kicker, title, lead, big{value, unit, label, caption}, legend[{key: ex|risk, label, note}], layers[{q, title, text, href, link}], foot, links`。点阵固定 200 格，亮色格的位置写在模板开头的 `risk` 数组里，比例只是示意，`caption` 里要写明。
+- **关于 Width**：`type: company`（`sections/company.njk`）。字段：`kicker, title, lead, ctas, facts[{value, unit, title, text}]`。
+- 首页原来的「和现有工具并排用」对照表挪到了平台总览页（`/platform/`）；多笔交易追踪那一段只留在资金追踪页（`/products/investigations/`）。
+

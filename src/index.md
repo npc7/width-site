@@ -1,29 +1,64 @@
 ---
 layout: layouts/page.njk
 bodyClass: home-v2
-title: Stablecoin AML screening for USDT and USDC
-fullTitle: Width DART | Stop tainted USDT and USDC, clear everyone else
-description: DART screens USDT and USDC in time order. It only counts money that could actually have reached you, so false alarms drop, and every point comes with its evidence. Median 0.61 s for a fully traced screening.
+title: Asia's stablecoin risk intelligence
+fullTitle: Width | Asia's stablecoin risk intelligence
+description: Width is a blockchain data and risk intelligence company based in Asia and focused on stablecoins. We build the onchain risk database for USDT and USDC, with 200 million labeled addresses, our own sanctions data and fund paths you can check. Exchanges, wallets, payment firms, custodians and investigators use DART to decide what is safe to accept.
 sections:
   - type: ledger
-    eyebrow: WIDTH DART · USDT and USDC risk screening
+    eyebrow: WIDTH · Blockchain data and risk intelligence
+    kicker: Width · Blockchain data & risk intelligence
     poster: true
-    title: Connected<br>≠ tainted
-    lead: "**Stop tainted stablecoins. Clear everyone else.** DART only counts money that could actually have reached you. Every hop is checked for timing, and paths where money left before it arrived are dropped. Every point ties to a rule and a path, so you can explain any decision to a regulator."
+    titleSize: m
+    title: Asia's stablecoin<br>risk intelligence
+    lead: "**Width builds the onchain risk database for stablecoins.** Who an address belongs to, which addresses are a problem, and how the money got here, all kept as data you can check. Exchanges, wallets, payment firms, custodians and investigators use it to decide whether a USDT or USDC payment is safe to accept."
     ctas:
       - { label: Get access, href: /contact/ }
-      - { label: See how DART decides, href: "#story" }
+      - { label: See our method, href: "#story" }
     note: Free until 31 December 2028 · Console, API and MCP included
     stats:
-      - { value: "0.61", unit: s, label: "median time for a fully traced screening" }
+      - { value: 200M, label: "labeled addresses, over 90% of them exchange addresses" }
+      - { value: "428", label: "exchanges whose wallets we recognize" }
       - { value: 1.5M+, label: "API calls a week in production, November 2026" }
-      - { value: 200M, label: "labeled addresses, covering 428 exchanges" }
-      - { value: Same day, label: "FinCEN 9714 order published, ruleset live" }
+      - { value: "12", unit: yrs, label: "in KYC and financial compliance" }
+
+  - type: thesis
+    id: why-stablecoins
+    kicker: Our view
+    title: Stablecoins became payment rails. <em>Rules and risk followed.</em>
+    lead: Stablecoins have moved from a trading tool to a channel for payments, settlement and cross-border transfers. Every institution that accepts them now has to answer the same question. Where did this money come from?
+    events:
+      - { date: "2023-08", text: "Singapore's MAS finalises its stablecoin regulatory framework", src: "Monetary Authority of Singapore (MAS)" }
+      - { date: "2024-06", text: "The EU's MiCA rules for stablecoins start to apply", src: "European Banking Authority (EBA)" }
+      - { date: "2025-06", text: "FATF reports that most onchain illicit activity now involves stablecoins", src: "FATF targeted update on virtual assets" }
+      - { date: "2025-07", text: "The US GENIUS Act is signed, the first federal framework for payment stablecoins", src: "Signed into law on 18 July 2025" }
+      - { date: "2025-08", text: "Hong Kong's Stablecoins Ordinance takes effect and issuers need a licence", src: "Hong Kong Monetary Authority (HKMA)" }
+      - { date: "2026-07", text: "FATF's seventh update finds illicit use of stablecoins is still rising", src: "FATF targeted update on virtual assets" }
+    claim:
+      kicker: Width's choice
+      title: Not every asset. <em>Stablecoins, in depth.</em>
+      text: Who a USDT or USDC address belongs to, where its money came from and whether it ever received tainted funds. We turn each of these into data you can check. Keep your current tools for other assets.
+
+  - type: atlas
+    id: database
+    kicker: What we build
+    title: The onchain <em>risk database</em> for stablecoins
+    lead: To decide whether a payment is safe to accept, you need to know three things. Who is on the other side, which addresses are a problem, and how the money got here. We keep all three as data.
+    big: { value: "200", unit: M, label: labeled addresses, caption: "Illustration: each square stands for one million labeled addresses." }
+    legend:
+      - { key: ex, label: Exchange addresses, note: over 90% }
+      - { key: risk, label: "Sanctions, issuer freezes, hacks, scams, mixers and other labels", note: updated continuously }
+    layers:
+      - { q: Who is on the other side?, title: Address labels, text: "200 million labeled addresses covering 428 exchanges. Because we recognize exchanges, their other users never count against you.", href: /products/intelligence/, link: Labels and intelligence }
+      - { q: Which addresses are a problem?, title: Risk lists, text: "Our own sanctions data, plus labels for issuer freezes, hacks, scams and mixers, updated continuously. The FinCEN 9714 order became a built-in ruleset the day it was published.", href: /data/, link: Sanctions updates }
+      - { q: How did the money get here?, title: Fund paths, text: "The time, amount and share of every hop can be checked, and tracing continues on the destination chain after a bridge. Tron and major EVM chains, as returned live by the API.", href: /chains/, link: Supported chains }
+    foot: More than 1.5 million production calls a week read this one dataset.
 
   - type: story
     id: story
+    kicker: "Our method · Connected doesn't mean tainted"
     title: Out at 10:02. <em>In at 10:05.</em>
-    lead: The middle address paid your user at 10:02. The risky funds only reached it at 10:05. Money that left before it arrived cannot be the same money, yet connection-only screening still counts the path. DART checks the time and amount of every hop, and only counts money that actually reached you.
+    lead: The middle address paid your user at 10:02. The risky funds only reached it at 10:05. Money that left before it arrived cannot be the same money, yet connection-only screening still counts the path. DART checks the time and amount of every hop, and only counts money that actually reached you. That is how DART stops tainted stablecoins and clears everyone else.
     old:
       label: The connection approach
       q: Is this address connected to a risky one?
@@ -57,6 +92,7 @@ sections:
 
   - type: stack
     id: stack
+    kicker: Our product · DART
     tone: alt
     title: One dataset, three layers, <em>one AI assistant</em>
     lead: Labels, screening verdicts and fund tracing all run on the same data and the same rules. The AI assistant does the legwork, and your team signs off.
@@ -95,6 +131,7 @@ sections:
 
   - type: cases
     eyebrow: In production
+    kicker: Who uses it
     title: Teams already running on DART
     items:
       - icon: wallet
@@ -116,22 +153,6 @@ sections:
         title: A wallet and custody infrastructure provider
         text: Screens every deposit and withdrawal for its enterprise wallets, so its clients get KYA and KYT without buying their own.
     note: Customer names withheld. Figures from DART production data, November 2026.
-
-  - type: table
-    id: why
-    tone: alt
-    eyebrow: Next to your current tools
-    title: Already have a KYT provider? <em>Here's what DART adds</em>
-    lead: Most teams we work with already run one or more onchain analytics tools. DART is not another copy of them. It is the stablecoin specialist that explains its own answer.
-    head: [When you need, DART gives you]
-    rows:
-      - ["To know why two tools disagree", "Every point traced to a rule, a path, a hop, an amount and a share, so a disagreement becomes a line-by-line comparison"]
-      - ["Fewer false alarms, nothing severe missed", "Time-ordered tracing and higher bars for distant links. Direct contact with sanctions or terrorist financing is a hit from 10 USD up"]
-      - ["Your own policy, not a vendor's", "72 rules, all readable and editable. A rule change re-scores a stored case in about a second"]
-      - ["New sanctions covered fast", "The FinCEN 9714 order was published on 6 November and a ruleset was live the same day. Customer requests often ship the next day"]
-      - ["Every chain an address lives on", "An EVM address is the same wallet on every EVM chain. One call checks them all and puts the worst result on top"]
-      - ["Results your own systems can use", "Structured JSON with the score, the verdict, the highlights and the full evidence, plus MCP for AI agents"]
-    note: DART covers USDT and USDC. Keep your current tools for other assets.
 
   - type: audiences
     id: who
@@ -199,24 +220,24 @@ sections:
         href: /check/
         link: About the address check
 
-  - type: split
-    id: tracing
-    eyebrow: Built with investigators
-    title: Many transactions, <em>one fund trail</em>
-    text: "A scam case rarely comes as one transfer. Victims pay in dozens of transactions, and the money splits, merges and changes chains. We shaped DART's multi-transaction tracing with law enforcement investigators who trace stablecoin cases every day. Put every transaction in a case into one trace and follow them all forward together."
-    points:
-      - "**Up to 500 transactions in one case**, or start from an address"
-      - "**See where the funds meet**: addresses shared across the transactions come to the top"
-      - "**See where the money is now**: still at unlabeled addresses (freeze leads), at exchanges, or at sanctioned and frozen addresses, with each address's current balance read from the chain"
-      - "**Choose how funds are apportioned**: pro rata, first-in-first-out (FIFO) or last-in-first-out (LIFO)"
-      - "**Through bridges and swaps**: USDT0 and Circle CCTP transfers continue on the destination chain, and DEX swaps are resolved inside the transaction instead of spilling into pool noise"
+  - type: company
+    id: company
+    tone: alt
+    kicker: About Width
+    title: Twelve years in compliance, <em>now onchain</em>
+    lead: "Width has worked in KYC and financial compliance for 12 years, with teams in Singapore, Hong Kong and Beijing. We build the data, the labels, the rules and the scoring ourselves. **Our goal is for every institution in Asia that accepts stablecoins to decide with Width data.**"
     ctas:
-      - { label: Fund tracing & investigations, href: /products/investigations/ }
-      - { label: For law enforcement, href: /partners/lea/ }
-    visual: multitrace
+      - { label: About Width, href: /about/ }
+      - { label: Trust center, href: /trust/ }
+    facts:
+      - { value: "12", unit: years, title: KYC and financial compliance, text: "The Width compliance platform also covers KYC and KYB, transaction monitoring, case management, list screening and the Travel Rule." }
+      - { value: "3", unit: offices, title: Singapore · Hong Kong · Beijing, text: "Teams in three cities, close to our customers' compliance and engineering teams." }
+      - { value: "3", unit: ISO certifications, title: "27001 · 27701 · 42001", text: "Certified for information security, privacy and AI management. A SOC 2 Type II audit is in progress." }
+      - { value: "5", unit: kinds of institution, title: From exchanges to law enforcement, text: "Exchanges, wallets, payment firms, custodians and law enforcement all use the same data and engine." }
 
   - type: posts
-    title: Latest articles
+    kicker: Research and briefs
+    title: Latest research and DART Briefs
     limit: 3
 
   - type: cta

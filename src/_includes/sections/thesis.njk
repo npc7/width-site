@@ -1,0 +1,33 @@
+{#- thesis：公司的判断（为什么专做稳定币）。左边一句判断，右边一条带出处的时间线，下面一句结论（Width 的选择）。
+    kicker, title, lead, events[{date, text, src}], note, claim{kicker, title, text}
+    events 只写查得到出处的公开事实（监管机构、国际组织），src 写出处名称；不引用同行的报告。 -#}
+<section class="section thesis {{ s.tone }}"{% if s.id %} id="{{ s.id }}"{% endif %}>
+  <div class="container">
+    <div class="thesis-grid">
+      <div class="thesis-copy">
+        {%- if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
+        <h2>{{ s.title | safe }}</h2>
+        {%- if s.lead %}<p class="thesis-lead">{{ s.lead | mdi | safe }}</p>{% endif %}
+      </div>
+      <div class="thesis-side">
+        <ol class="thesis-line">
+          {%- for e in s.events %}
+          <li class="thesis-ev">
+            <time>{{ e.date }}</time>
+            <p>{{ e.text | mdi | safe }}</p>
+            {%- if e.src %}<span class="thesis-src">{{ e.src }}</span>{% endif %}
+          </li>
+          {%- endfor %}
+        </ol>
+        {%- if s.note %}<p class="thesis-note">{{ s.note | mdi | safe }}</p>{% endif %}
+      </div>
+    </div>
+    {%- if s.claim %}
+    <div class="thesis-claim">
+      {%- if s.claim.kicker %}<p class="kicker">{{ s.claim.kicker }}</p>{% endif %}
+      <p class="thesis-claim-title">{{ s.claim.title | safe }}</p>
+      {%- if s.claim.text %}<p class="thesis-claim-text">{{ s.claim.text | mdi | safe }}</p>{% endif %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

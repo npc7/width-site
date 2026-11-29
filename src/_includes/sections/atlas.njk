@@ -1,0 +1,48 @@
+{#- atlas：我们建的数据库（深色整幅）。左边一个大数字和一片点阵（每个点代表一份已标注地址），右边三层数据各回答一个问题。
+    kicker, title, lead, big{value, unit, label, caption}, legend[{key: ex|risk, label, note}],
+    layers[{q, title, text, href?, link?}], foot, links[{label, href}]
+    点阵共 200 个点（20 × 10），深色点是交易所地址，亮色点是风险与其他标签；比例只是示意（九成以上是交易所地址），图注里要写明。 -#}
+{%- set risk = [7, 23, 38, 52, 69, 81, 96, 104, 117, 133, 148, 159, 171, 186, 195] -%}
+<section class="atlas"{% if s.id %} id="{{ s.id }}"{% endif %}>
+  <div class="container">
+    <div class="atlas-head">
+      {%- if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
+      <h2>{{ s.title | safe }}</h2>
+      {%- if s.lead %}<p class="atlas-lead">{{ s.lead | mdi | safe }}</p>{% endif %}
+    </div>
+    <div class="atlas-main">
+      <div class="atlas-big">
+        {%- set b = s.big %}
+        <p class="atlas-num">{{ b.value }}{% if b.unit %}<small>{{ b.unit }}</small>{% endif %}</p>
+        <p class="atlas-num-label">{{ b.label }}</p>
+        <svg class="atlas-dots" viewBox="0 0 400 200" role="img" aria-label="{{ b.caption }}">
+          {%- for i in range(0, 200) %}
+          <rect class="ad{% if i in risk %} is-risk{% endif %}" style="--c:{{ i % 20 }}" x="{{ (i % 20) * 20 + 3 }}" y="{{ (i / 20) | round(0, 'floor') * 20 + 3 }}" width="14" height="14"/>
+          {%- endfor %}
+        </svg>
+        <ul class="atlas-legend">
+          {%- for g in s.legend %}
+          <li class="is-{{ g.key }}"><i aria-hidden="true"></i><span>{{ g.label }}</span>{% if g.note %}<b>{{ g.note }}</b>{% endif %}</li>
+          {%- endfor %}
+        </ul>
+        {%- if b.caption %}<p class="atlas-caption">{{ b.caption }}</p>{% endif %}
+      </div>
+      <ol class="atlas-layers">
+        {%- for l in s.layers %}
+        <li class="atlas-layer">
+          <span class="atlas-q">{{ l.q }}</span>
+          <h3>{{ l.title }}</h3>
+          <p>{{ l.text | mdi | safe }}</p>
+          {%- if l.href %}<a class="link-arrow" href="{{ l.href | locale(lang) }}">{{ l.link }}</a>{% endif %}
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+    {%- if s.foot or s.links %}
+    <div class="atlas-foot">
+      {%- if s.foot %}<p>{{ s.foot | mdi | safe }}</p>{% endif %}
+      {%- if s.links %}<div class="atlas-links">{% for k in s.links %}<a href="{{ k.href | locale(lang) }}">{{ k.label }}</a>{% endfor %}</div>{% endif %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

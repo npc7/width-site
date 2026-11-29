@@ -204,3 +204,17 @@ html.rv-all .ne-s { stroke-dashoffset: 0 !important; }
 /* 「三个不等于」：每一行从左滑入，左半句先暗后亮 */
 html.motion .mark[data-rv] { transform: translateY(40px); }
 html.motion .mark[data-rv].in, html.rv-all .mark[data-rv] { transform: none; }
+
+/* ---------- 12. V4：判断时间线、数据库点阵、公司事实 ---------- */
+html.motion .thesis-ev[data-rv] { transform: translateY(18px); filter: none; }
+html.motion .thesis-ev[data-rv].in, html.rv-all .thesis-ev[data-rv] { transform: none; }
+html.motion .atlas-big[data-rv] { transform: none; filter: none; }
+html.motion .atlas-big .ad { opacity: 0; }
+html.motion .atlas-big.in .ad { animation: ad-in .5s calc(.15s + var(--c, 0) * 32ms) cubic-bezier(.16, 1, .3, 1) both; }
+html.motion .atlas-big.in .ad.is-risk { animation: ad-risk .6s calc(.95s + var(--c, 0) * 32ms) cubic-bezier(.3, 1.6, .5, 1) both; transform-box: fill-box; transform-origin: center; }
+html.rv-all .atlas-big .ad { opacity: 1; animation: none; }
+@keyframes ad-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes ad-risk { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+html.motion .atlas-layer[data-rv] { transform: translateY(26px); }
+html.motion .atlas-layer[data-rv].in, html.rv-all .atlas-layer[data-rv] { transform: none; }
+@media (prefers-reduced-motion: reduce) { .atlas-big .ad { opacity: 1 !important; animation: none !important; } }

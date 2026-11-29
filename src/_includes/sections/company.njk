@@ -1,0 +1,23 @@
+{#- company：关于 Width（公司层面的背书）。左边一句话和链接，右边四格事实。
+    kicker, title, lead, ctas, facts[{value, unit?, title, text}]
+    facts 只写查得到的公司事实（年限、办公室、认证、服务对象），不点名客户和合作方。 -#}
+<section class="section company {{ s.tone }}"{% if s.id %} id="{{ s.id }}"{% endif %}>
+  <div class="container">
+    <div class="company-grid">
+      <div class="company-copy">
+        {%- if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
+        <h2>{{ s.title | safe }}</h2>
+        {%- if s.lead %}<p class="company-lead">{{ s.lead | mdi | safe }}</p>{% endif %}
+        {%- set ctas = s.ctas %}{% include "partials/ctas.njk" %}
+      </div>
+      <dl class="company-facts">
+        {%- for f in s.facts %}
+        <div class="company-fact">
+          <dt>{{ f.value }}{% if f.unit %}<small>{{ f.unit }}</small>{% endif %}</dt>
+          <dd><strong>{{ f.title }}</strong>{{ f.text | mdi | safe }}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+</section>

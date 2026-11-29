@@ -1,16 +1,16 @@
 ---
 layout: layouts/page.njk
 permalink: /zh/about/
-title: 关于 Width：以稳定币为核心的链上情报
-description: Width 是以稳定币为核心的链上情报与合规公司，团队在新加坡、香港、北京。DART 是 Width 的链上风控引擎，服务交易所、钱包、支付公司、托管机构和执法机构。
+title: 关于 Width：立足亚洲，专做稳定币风控
+description: Width 是立足亚洲的链上数据与风控公司，专做稳定币，团队在新加坡、香港、北京。DART 是 Width 的链上风控引擎，服务交易所、钱包、支付公司、托管机构和执法机构。
 breadcrumb:
   - { label: 关于我们 }
 sections:
   - type: hero
     compact: true
     eyebrow: 关于 WIDTH
-    title: 该拦的拦住，<em>正常用户不误伤</em>
-    lead: Width 做 KYC 和金融合规 12 年，DART 是我们把这套能力延伸到链上的产品，只做 USDT 和 USDC。我们用自建的数据、标签和规则，帮机构把问题资金挡在门外、让正常用户顺利通过，每一个结论都说得清。
+    title: 立足亚洲，<em>专做稳定币风控</em>
+    lead: Width 是立足亚洲的链上数据与风控公司，只做稳定币。我们的目标是亚洲每一家收稳定币的机构，都用 Width 的数据做判断。我们做 KYC 和金融合规 12 年，DART 是我们把这套能力延伸到链上的产品：用自建的数据、标签和规则，帮机构把问题资金挡在门外、让正常用户顺利通过，每一个结论都说得清。
     ctas:
       - { label: 联系我们, href: /contact/ }
       - { label: 合作伙伴, href: /partners/, style: ghost }

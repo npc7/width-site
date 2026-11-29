@@ -99,6 +99,21 @@ sections:
       - Inbound and outbound are weighted separately, and distant hops weigh less
     visual: scores
 
+  - type: table
+    id: why
+    eyebrow: Next to your current tools
+    title: Already have a KYT provider? <em>Here's what DART adds</em>
+    lead: Most teams we work with already run one or more onchain analytics tools. DART is not another copy of them. It is the stablecoin specialist that explains its own answer.
+    head: [When you need, DART gives you]
+    rows:
+      - ["To know why two tools disagree", "Every point traced to a rule, a path, a hop, an amount and a share, so a disagreement becomes a line-by-line comparison"]
+      - ["Fewer false alarms, nothing severe missed", "Time-ordered tracing and higher bars for distant links. Direct contact with sanctions or terrorist financing is a hit from 10 USD up"]
+      - ["Your own policy, not a vendor's", "72 rules, all readable and editable. A rule change re-scores a stored case in about a second"]
+      - ["New sanctions covered fast", "New sanctions and enforcement orders ship as built-in rulesets. Customer requests often ship the next day"]
+      - ["Every chain an address lives on", "An EVM address is the same wallet on every EVM chain. One call checks them all and puts the worst result on top"]
+      - ["Results your own systems can use", "Structured JSON with the score, the verdict, the highlights and the full evidence, plus MCP for AI agents"]
+    note: DART covers USDT and USDC. Keep your current tools for other assets.
+
   - type: faq
     eyebrow: FAQ
     title: Common questions

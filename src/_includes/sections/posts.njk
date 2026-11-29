@@ -1,4 +1,4 @@
-{#- posts：最新文章。limit(默认 3), category? -#}
+{#- posts：最新文章。kicker?, title?, limit(默认 3), category? -#}
 {%- set list = collections.posts_zh if lang == 'zh' else collections.posts_en -%}
 {%- if s.category %}{% set list = list | where("category", s.category) %}{% endif -%}
 {%- if list | length %}
@@ -7,6 +7,7 @@
     <div class="section-head row">
       <div>
         {%- if s.eyebrow %}<p class="eyebrow">{{ s.eyebrow }}</p>{% endif %}
+        {%- if s.kicker %}<p class="kicker">{{ s.kicker }}</p>{% endif %}
         <h2>{{ s.title or i18n[lang].latest }}</h2>
       </div>
       <a class="link-arrow" href="{{ '/blog/' | locale(lang) }}">{{ i18n[lang].allPosts }}</a>

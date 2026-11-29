@@ -1,16 +1,16 @@
 ---
 layout: layouts/page.njk
 permalink: /about/
-title: "About Width: onchain intelligence built around stablecoins"
-description: Width is an onchain intelligence and compliance company focused on stablecoins, with teams in Singapore, Hong Kong and Beijing. DART is its onchain risk engine for exchanges, wallets, payment companies, custodians and law enforcement.
+title: "About Width: Asia's stablecoin risk intelligence company"
+description: Width is a blockchain data and risk intelligence company focused on stablecoins, with teams in Singapore, Hong Kong and Beijing. DART is its onchain risk engine for exchanges, wallets, payment companies, custodians and law enforcement.
 breadcrumb:
   - { label: About us }
 sections:
   - type: hero
     compact: true
     eyebrow: About Width
-    title: Stop tainted stablecoins, <em>clear everyone else</em>
-    lead: Width has worked in KYC and financial compliance for 12 years. DART is how we took that onchain, built only for USDT and USDC. We use our own data, labels and rules to help institutions stop tainted funds and let good customers through, with every decision explained.
+    title: Asia's stablecoin <em>risk intelligence company</em>
+    lead: Width is a blockchain data and risk intelligence company based in Asia and focused on stablecoins. Our goal is for every institution in Asia that accepts stablecoins to decide with Width data. We have worked in KYC and financial compliance for 12 years, and DART is how we took that work onchain. We use our own data, labels and rules to help institutions stop tainted funds and let good customers through, with every decision explained.
     ctas:
       - { label: Contact us, href: /contact/ }
       - { label: Partners, href: /partners/, style: ghost }

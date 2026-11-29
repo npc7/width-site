@@ -1,29 +1,63 @@
 ---
 layout: layouts/page.njk
 bodyClass: home-v2
-title: 稳定币链上风控与 KYT 筛查
-fullTitle: Width DART｜USDT / USDC 链上风控：该拦的拦住，正常用户不误伤
-description: DART 专做 USDT / USDC 链上风控。只算真的流得到你这里的钱：每一跳都核对时间，误报从源头减少；每一分都对应一条规则、一条路径，拿给监管也说得清。需要追资金的筛查中位 0.61 秒。
+title: 稳定币风控，亚洲看 Width
+fullTitle: Width｜稳定币风控，亚洲看 Width：链上稳定币风险数据库与 DART 风控引擎
+description: Width 立足亚洲，专做稳定币风控。我们建链上稳定币风险数据库：2 亿已标注地址、自建制裁库、可核对的资金路径。交易所、钱包、支付公司、托管机构和执法机构用 DART 判断一笔 USDT、USDC 能不能收。
 sections:
   - type: ledger
-    eyebrow: WIDTH DART · USDT / USDC 链上风控
+    eyebrow: WIDTH · 链上数据与风控
+    kicker: Width · 立足亚洲的链上数据与风控公司
     poster: true
-    title: 有关联<br>≠ 收了问题资金
-    lead: "**该拦的拦住，正常用户不误伤。** DART 只算真的流到你这里的钱：每一跳都核对时间，钱还没到就先转出的路径直接排除。每一分都对应一条规则、一条路径，拿给监管也说得清。"
+    title: 稳定币风控，<br>亚洲看 Width
+    lead: "**Width 建的是链上稳定币风险数据库。** 地址是谁、哪些地址有问题、钱是怎么走过来的，我们都做成可以核对的数据。交易所、钱包、支付公司、托管机构和执法机构，用它判断一笔 USDT、USDC 能不能收。"
     ctas:
       - { label: 开通账号, href: /contact/ }
-      - { label: 看 DART 怎么判, href: "#story" }
+      - { label: 看我们的方法, href: "#story" }
     note: 接入即免费用到 2028 年 12 月 31 日 · 控制台、API、MCP 全部可用
     stats:
-      - { value: "0.61", unit: 秒, label: 需要追资金的筛查，中位耗时 }
+      - { value: "2", unit: 亿, label: 已标注地址，九成以上是交易所地址 }
+      - { value: "428", unit: 家, label: 认得出钱包的交易所 }
       - { value: "150", unit: 万+, label: 每周生产环境 API 调用（2026 年 11 月） }
-      - { value: "2", unit: 亿, label: 已标注地址，认得出 428 家交易所 }
-      - { value: 当天, unit: 上线, label: FinCEN 9714 命令发布当天，规则集上线 }
+      - { value: "12", unit: 年, label: 做 KYC 与金融合规 }
+
+  - type: thesis
+    id: why-stablecoins
+    kicker: 我们的判断
+    title: 稳定币成了支付通道，<br><em>监管和风险都跟着来了</em>
+    lead: 稳定币已经从交易工具变成支付、结算和跨境转账的通道。收稳定币的机构，都要回答同一个问题：这笔钱从哪来。
+    events:
+      - { date: "2023-08", text: "新加坡金管局公布稳定币监管框架", src: "新加坡金融管理局（MAS）" }
+      - { date: "2024-06", text: "欧盟 MiCA 的稳定币规则开始适用", src: "欧洲银行管理局（EBA）" }
+      - { date: "2025-06", text: "FATF：链上的非法活动，多数已经涉及稳定币", src: "FATF 虚拟资产定向更新报告" }
+      - { date: "2025-07", text: "美国《GENIUS 法案》签署，首个联邦层面的支付稳定币框架", src: "2025 年 7 月 18 日签署成法" }
+      - { date: "2025-08", text: "香港《稳定币条例》生效，发行法币稳定币须持牌", src: "香港金融管理局（HKMA）" }
+      - { date: "2026-07", text: "FATF 第七次更新：稳定币被非法使用的情况仍在上升", src: "FATF 虚拟资产定向更新报告" }
+    claim:
+      kicker: Width 的选择
+      title: 不求覆盖所有资产，<br><em>只把稳定币做深</em>
+      text: USDT、USDC 的地址是谁、钱从哪来、有没有收过问题资金，我们一条一条做成可以核对的数据。其他资产，继续用你现在的工具。
+
+  - type: atlas
+    id: database
+    kicker: 我们建的东西
+    title: 链上稳定币<em>风险数据库</em>
+    lead: 判断一笔钱能不能收，先要知道三件事：对方是谁，哪些地址有问题，钱是怎么走过来的。这三件事，我们都做成了数据。
+    big: { value: "2", unit: 亿, label: 已标注地址, caption: 示意图：每格代表 100 万个已标注地址。 }
+    legend:
+      - { key: ex, label: 交易所地址, note: 九成以上 }
+      - { key: risk, label: 制裁、发行方冻结、黑客、诈骗、混币等标签, note: 持续更新 }
+    layers:
+      - { q: 对方是谁, title: 地址标签, text: "2 亿已标注地址，认得出 428 家交易所。认得出交易所，交易所的其他用户才不会牵连你。", href: /products/intelligence/, link: 标签与情报 }
+      - { q: 哪些地址有问题, title: 风险名单, text: "自建制裁库；发行方冻结、黑客、诈骗、混币等标签持续更新。FinCEN 9714 命令发布当天，对应的规则集就上线了。", href: /data/, link: 制裁动态 }
+      - { q: 钱是怎么走过来的, title: 资金路径, text: "每一跳的时间、金额和占比都能核对，跨链后在目标链上接着追。覆盖 Tron 和主流 EVM 链，以接口实时返回为准。", href: /chains/, link: 支持的链 }
+    foot: 每周 150 万次以上的生产调用，读的都是这一套数据。
 
   - type: story
     id: story
+    kicker: 我们的方法 · 有关联，不等于收了问题资金
     title: 10:02 已转出，<br><em>10:05 才到账</em>
-    lead: 中间地址 10:02 就把钱转给了你的用户，风险资金 10:05 才到它那里。钱还没到就先转出，这条路径不成立。只看有没有关联，它照样被算进来；DART 按时间和金额核对每一跳，只算真的流到你这里的钱。
+    lead: 中间地址 10:02 就把钱转给了你的用户，风险资金 10:05 才到它那里。钱还没到就先转出，这条路径不成立。只看有没有关联，它照样被算进来；DART 按时间和金额核对每一跳，只算真的流到你这里的钱。所以该拦的拦住，正常用户不误伤。
     old:
       label: 只看关联的做法
       q: 这个地址和风险地址有没有关联？
@@ -57,6 +91,7 @@ sections:
 
   - type: stack
     id: stack
+    kicker: 我们的产品 · DART
     tone: alt
     title: 一套数据，三层能力，<em>一个 AI 助手</em>
     lead: 从标签数据到筛查判定，再到资金追踪，DART 用的是同一套数据和规则；AI 助手帮你跑腿，最后由你签字。
@@ -95,6 +130,7 @@ sections:
 
   - type: cases
     eyebrow: 在生产环境
+    kicker: 谁在用
     title: 已经在用 DART 的机构
     items:
       - icon: wallet
@@ -116,22 +152,6 @@ sections:
         title: 某钱包与托管基础设施服务商
         text: 为旗下企业钱包的每笔充提做筛查，下游企业开箱即有 KYA / KYT，不用各自采购。
     note: 案例均匿名展示。数据来自 DART 生产环境，截至 2026 年 11 月。
-
-  - type: table
-    id: why
-    tone: alt
-    eyebrow: 和现有工具并排用
-    title: 已经在用链上分析工具？<em>DART 补上的是这些</em>
-    lead: 和我们合作的机构，大多已经在用一家或几家链上分析工具。DART 不是再做一份同样的东西，而是专做稳定币、把每个结论讲清楚的那一个。
-    head: [你需要的, DART 给你的]
-    rows:
-      - ["知道两家工具为什么结果不一样", "每一分都能拆到规则、路径、跳数、金额和占比，差异可以逐条对照"]
-      - ["稳定币流水少误报，严重风险不漏", "默认按时序追踪，远距离关联门槛更高；一跳内碰到制裁、恐怖融资，超过 10 美元就命中"]
-      - ["按你自己的口径，而不是供应商的口径", "72 条规则全部可读、可改；改完用原任务约 1 秒重新判定，前后对比"]
-      - ["监管新规尽快覆盖", "FinCEN 9714 命令发布当天上线规则集；客户提的问题，常常第二天就上线"]
-      - ["一个地址的所有链一次查完", "同一个 EVM 地址在每条链上都是同一个钱包。一次调用探测所有链和币种，最差的结果排最前"]
-      - ["结果能直接进你自己的系统", "结构化 JSON：分数、处置、重点关注和完整证据；AI 助手可以通过 MCP 直接调用"]
-    note: DART 专做 USDT / USDC，其他资产继续用你现在的工具。
 
   - type: audiences
     id: who
@@ -199,24 +219,24 @@ sections:
         href: /check/
         link: 了解个人地址体检
 
-  - type: split
-    id: tracing
-    eyebrow: 和调查员一起打磨
-    title: 几十笔转账，<em>一条资金链</em>
-    text: "诈骗案很少只有一笔。受害人分几十笔打款，钱又被拆开、合并、换链。DART 的多笔交易追踪是和每天办稳定币案件的执法调查员一起打磨出来的：把一个案子里的所有交易放进同一个追踪，一起往下追。"
-    points:
-      - "**一个案子最多 500 笔交易一起追**，也可以从一个地址出发"
-      - "**看钱在哪里汇合**：多笔交易共同经过的地址排在最前"
-      - "**看钱现在在哪**：还停在无标签地址（冻结线索）、进了交易所，还是到了制裁或冻结地址；每个地址的当前余额直接从链上读"
-      - "**资金分摊方式可选**：按比例、先进先出、后进先出"
-      - "**跨桥、过兑换不断线**：USDT0 和 Circle CCTP 跨链在目标链上续追；DEX 兑换在交易内部解析，不会被资金池的流水淹没"
+  - type: company
+    id: company
+    tone: alt
+    kicker: 关于 Width
+    title: 做了 12 年合规，<br><em>现在做到链上</em>
+    lead: "Width 做 KYC 和金融合规 12 年，团队在新加坡、香港和北京。数据、标签、规则和评分都是自建的。**我们的目标：亚洲每一家收稳定币的机构，都用 Width 的数据做判断。**"
     ctas:
-      - { label: 看资金追踪与调查, href: /products/investigations/ }
-      - { label: 执法合作, href: /partners/lea/ }
-    visual: multitrace
+      - { label: 关于 Width, href: /about/ }
+      - { label: 信任中心, href: /trust/ }
+    facts:
+      - { value: "12", unit: 年, title: KYC 与金融合规, text: "Width 合规平台同时提供 KYC / KYB、交易监控、案件管理、名单筛查和 Travel Rule。" }
+      - { value: "3", unit: 地, title: 新加坡 · 香港 · 北京, text: "团队分布在三地，就近支持客户的合规和工程团队。" }
+      - { value: "3", unit: 项 ISO 认证, title: "27001 · 27701 · 42001", text: "信息安全、隐私、AI 管理体系均已认证；SOC 2 Type II 审计进行中。" }
+      - { value: "5", unit: 类机构, title: 从交易所到执法机构, text: "交易所、钱包、支付公司、托管机构和执法机构，用的是同一套数据和引擎。" }
 
   - type: posts
-    title: 最新文章
+    kicker: 研究与快报
+    title: 最新研究与 DART 快报
     limit: 3
 
   - type: cta
