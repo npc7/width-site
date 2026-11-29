@@ -1,16 +1,16 @@
 ---
 layout: layouts/page.njk
 bodyClass: home-v2
-title: Asia's stablecoin risk intelligence
-fullTitle: Width | Asia's stablecoin risk intelligence
+title: For stablecoin risk, Asia looks to Width
+fullTitle: Width | For stablecoin risk, Asia looks to Width
 description: Width is a blockchain data and risk intelligence company based in Asia and focused on stablecoins. We build the onchain risk database for USDT and USDC, with 200 million labeled addresses, our own sanctions data and fund paths you can check. Exchanges, wallets, payment firms, custodians and investigators use DART to decide what is safe to accept.
 sections:
   - type: ledger
     eyebrow: WIDTH · Blockchain data and risk intelligence
-    kicker: Width · Blockchain data & risk intelligence
+    kicker: Width · Onchain data and risk intelligence, based in Asia
     poster: true
     titleSize: m
-    title: Asia's stablecoin<br>risk intelligence
+    title: For stablecoin risk,<br>Asia looks to Width
     lead: "**Width builds the onchain risk database for stablecoins.** Who an address belongs to, which addresses are a problem, and how the money got here, all kept as data you can check. Exchanges, wallets, payment firms, custodians and investigators use it to decide whether a USDT or USDC payment is safe to accept."
     ctas:
       - { label: Get access, href: /contact/ }

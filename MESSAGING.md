@@ -9,7 +9,7 @@
 | 层级 | 回答的问题 | 中文 | English |
 |---|---|---|---|
 | 身份 | Width 是谁 | 立足亚洲的链上数据与风控公司，专做稳定币 | A blockchain data and risk intelligence company based in Asia and focused on stablecoins |
-| 定位（首页首屏大字） | 占哪块地 | **稳定币风控，亚洲看 Width** | **Asia's stablecoin risk intelligence** |
+| 定位（首页首屏大字） | 占哪块地 | **稳定币风控，亚洲看 Width** | **For stablecoin risk, Asia looks to Width** |
 | 目标（写在「关于 Width」） | 要做到什么 | 亚洲每一家收稳定币的机构，都用 Width 的数据做判断 | Every institution in Asia that accepts stablecoins decides with Width data |
 | 我们建的东西 | 做什么 | 链上稳定币风险数据库 | The onchain risk database for stablecoins |
 | 方法 | 凭什么准 | 有关联，不等于收了问题资金（三个不等于） | Connected doesn't mean tainted |
